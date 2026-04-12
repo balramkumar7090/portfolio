@@ -2,6 +2,7 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import projectImg1 from "../assets/project3.avif";
 import projectImg2 from "../assets/project4.avif";
+import grocery  from  "../assets/grocery.jpg"
 import ProjectCard from './ProjectCard';
 import { FaArrowRight } from 'react-icons/fa';
 
@@ -19,13 +20,19 @@ const Projects = () => {
       {
         title: "chatapp",
         description: "Chat App ek real-time messaging application hai jisme users instant message send aur receive kar sakte hain.Isme user authentication, one-to-one chat, aur real-time communication ka feature hota hai.App fast, simple aur easy to use hai.",
-
-
         image: projectImg2,
         tech: ["React","Node.js","MongoDb","tailwindcss","Expressjs"],
         demo: "#",
         code: "#",
       },
+      {
+        title:"Grocery-app",
+        description:"The Grocery App is a full-stack web application designed to simplify online grocery shopping. It allows users to browse products, add items to their cart, manage orders, and complete purchases easily. The app includes features for user authentication, product management, and order tracking. It also provides an admin/seller dashboard to manage inventory, update product details, and monitor sales. Built with modern web technologies, the application ensures a smooth, fast, and user-friendly shopping experience.",
+        image:grocery,
+        tech: ["React","Node.js","MongoDb","tailwindcss","Expressjs"],
+        demo: "https://grocery-app-frontend-zeta.vercel.app/",
+        code: "https://grocery-app-frontend-zeta.vercel.app/",
+      }
     ]
   return (
    <motion.div
