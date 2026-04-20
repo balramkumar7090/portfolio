@@ -23,8 +23,8 @@ const Projects = () => {
         description: "Chat App ek real-time messaging application hai jisme users instant message send aur receive kar sakte hain.Isme user authentication, one-to-one chat, aur real-time communication ka feature hota hai.App fast, simple aur easy to use hai.",
         image: projectImg2,
         tech: ["React","Node.js","MongoDb","tailwindcss","Expressjs"],
-        demo: "#",
-        code: "#",
+        demo: "https://vercel.com/balram-kumars-projects/frontend-chat-app",
+        code: "https://vercel.com/balram-kumars-projects/frontend-chat-app",
       },
       {
         title:"Grocery-app",
