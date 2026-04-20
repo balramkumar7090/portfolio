@@ -2,6 +2,7 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import projectImg1 from "../assets/project3.avif";
 import projectImg2 from "../assets/project4.avif";
+import blog from "../assets/blog.avif"
 import grocery  from  "../assets/grocery.jpg"
 import ProjectCard from './ProjectCard';
 import { FaArrowRight } from 'react-icons/fa';
@@ -32,7 +33,15 @@ const Projects = () => {
         tech: ["React","Node.js","MongoDb","tailwindcss","Expressjs"],
         demo: "https://grocery-app-frontend-zeta.vercel.app/",
         code: "https://grocery-app-frontend-zeta.vercel.app/",
-      }
+      },
+      {
+       title: "Blog-App",
+       description: "The Blog App is a full-stack MERN application where users can create, read, update, and delete blog posts. It supports user authentication, image upload, and personalized dashboards. Users can register, login, and manage their blogs easily. The app also includes secure backend APIs, file handling, and a responsive UI for a smooth blogging experience.",
+       image: blog,
+       tech: ["React", "Node.js", "MongoDB", "Express.js", "Tailwind CSS"],
+       demo: "https://frontend-blog-app-self.vercel.app",
+       code: "https://frontend-blog-app-self.vercel.app"
+}
     ]
   return (
    <motion.div
